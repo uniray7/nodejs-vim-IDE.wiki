@@ -1,2 +1,3 @@
-[vim-surround](https://github.com/uniray7/nodejs-vim-IDE/wiki/vim-surround)
-[vim-web-indent](https://github.com/lukaszb/vim-web-indent)
+- [vim-surround](https://github.com/uniray7/nodejs-vim-IDE/wiki/vim-surround)
+- [vim-web-indent](https://github.com/lukaszb/vim-web-indent)
+- [tern_for_vim](https://github.com/ternjs/tern_for_vim)
